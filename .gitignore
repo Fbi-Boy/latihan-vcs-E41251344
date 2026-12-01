@@ -1,0 +1,12 @@
+# dependensi
+node_modules/
+# rahasia & konfigurasi lokal
+.env
+*.local
+# log & build
+*.log
+dist/
+# file sistem operasi / editor
+.DS_Store
+Thumbs.db
+.vscode/

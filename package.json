@@ -1,0 +1,1 @@
+{ "name": "latihan-vcs-e41251344", "version": "1.0.0", "main": "src/poin.js", "scripts": { "start": "node src/poin.js" } }
